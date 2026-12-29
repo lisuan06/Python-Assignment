@@ -287,9 +287,7 @@ def main() -> None:
         if choice == "1":
             next_id = add_expense(expense_list, next_id)
         elif choice == "2":
-            display_expenses(expense_list)
-            if expense_list:
-                delete_expense(expense_list)
+            delete_expense(expense_list)
         elif choice == "3":
             monthly_budget = set_monthly_budget()
         elif choice == "4":
